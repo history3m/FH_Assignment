@@ -20,5 +20,5 @@
 
 ## Part 2
 1. I chose this test case as most important since it goes through the whole booking process and includes the most options for a member to book. This also has the member book the most expensive option so would test the maximum we can charge a member at once.
-2. I chose this test case as the second most important since I can see there being a significant amount of members that would have some pre-conditions, especially if they are older in age. It seems important for members to be prohibited from performing a Heart CT Scan if they are at risk.
+2. I chose this test case as the second most important since I can see there being a significant amount of members that would have some pre-conditions, especially if they are older in age. It seems important for members to be prohibited from receiving a Heart CT Scan if they are at risk.
 3. I chose this test case as the third most important since member's need to be able to view their appointments after booking to know when to show up. It is also important that they can cancel their appointments in case something comes up and they cannot make it anymore.
