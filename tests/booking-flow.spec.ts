@@ -25,7 +25,7 @@ test('Schedule MRI Scan with Skeletal and Neurological Assessment plus Lungs CT 
         '01-23-1945',
         'Male',
     );
-    await signUpPage.scheduleScan('SimonMed Imaging Centers', 'Additional scheduling info', true);
+    await signUpPage.scheduleScan('SimonMed Imaging Centers', true);
     await signUpPage.payForAppointment('4242424242424242', '02/27', '123', 'United States', '78701');
 });
 
